@@ -30,6 +30,7 @@ export type ColorTokens = {
   textMuted: string;
   primary: string;
   primaryPressed: string;
+  primaryTint: string;
   onPrimary: string;
   accent: string;
   success: string;
@@ -46,6 +47,7 @@ export const lightColors: ColorTokens = {
   textMuted: palette.slate,
   primary: palette.tomato,
   primaryPressed: palette.tomatoDark,
+  primaryTint: '#FCE3DC',
   onPrimary: palette.white,
   accent: palette.saffron,
   success: palette.basil,
@@ -62,6 +64,7 @@ export const darkColors: ColorTokens = {
   textMuted: palette.ash,
   primary: palette.tomato,
   primaryPressed: palette.tomatoDark,
+  primaryTint: '#3B2420',
   onPrimary: palette.white,
   accent: palette.saffron,
   success: '#4CAF7A',
