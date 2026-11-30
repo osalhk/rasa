@@ -134,7 +134,7 @@ function ListFooter({ loadingMore, failed, finished, count, onRetry }: FooterPro
   if (failed) {
     return (
       <View style={styles.footer}>
-        <AppText muted>Couldn't load more recipes.</AppText>
+        <AppText muted>{"Couldn't load more recipes."}</AppText>
         <Button label="Retry" icon="refresh-cw" variant="secondary" onPress={onRetry} />
       </View>
     );
@@ -143,7 +143,7 @@ function ListFooter({ loadingMore, failed, finished, count, onRetry }: FooterPro
     return (
       <View style={styles.footer}>
         <AppText muted variant="caption">
-          You've seen all {count} recipes
+          {`You've seen all ${count} recipes`}
         </AppText>
       </View>
     );
