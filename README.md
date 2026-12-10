@@ -17,7 +17,7 @@ Rasa lets you sign in, browse recipes in an endlessly scrolling list, open a rec
 | --- | --- | --- |
 | ![Login](docs/screenshots/login.png) | ![Home](docs/screenshots/home.png) | ![Details](docs/screenshots/details.png) |
 
-| Favourites | Infinite scroll (loading more) | Dark mode |
+| Favourites | Infinite scroll (end of list) | Dark mode |
 | --- | --- | --- |
 | ![Favourites](docs/screenshots/favourites.png) | ![Infinite scroll](docs/screenshots/infinite-scroll.png) | ![Dark mode](docs/screenshots/dark-mode.png) |
 
