@@ -7,6 +7,8 @@ export type RecipeSummary = {
   difficulty: 'Easy' | 'Medium' | 'Hard' | string;
   rating: number;
   cookTimeMinutes: number;
+  /** Optional so favourites saved by older versions of the app still load. */
+  prepTimeMinutes?: number;
 };
 
 export type Recipe = RecipeSummary & {

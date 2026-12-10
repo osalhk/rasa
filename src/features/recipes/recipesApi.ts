@@ -3,7 +3,7 @@ import type { Recipe, RecipePage } from './types';
 import { getNextSkip, PAGE_SIZE } from './utils/pagination';
 
 /** Only ask for the fields a card needs, to keep list pages small. */
-const LIST_FIELDS = 'name,image,cuisine,difficulty,rating,cookTimeMinutes';
+const LIST_FIELDS = 'name,image,cuisine,difficulty,rating,prepTimeMinutes,cookTimeMinutes';
 
 export const recipesApi = baseApi.injectEndpoints({
   endpoints: (build) => ({

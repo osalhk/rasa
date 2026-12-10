@@ -43,7 +43,7 @@ export function RecipeCard({ recipe, onPress }: Props) {
         </AppText>
         <View style={styles.meta}>
           <Meta icon="star" label={recipe.rating.toFixed(1)} color={colors.accent} />
-          <Meta icon="clock" label={`${recipe.cookTimeMinutes} min`} color={colors.textMuted} />
+          <Meta icon="clock" label={`${totalMinutes(recipe)} min`} color={colors.textMuted} />
         </View>
       </View>
     </Pressable>
@@ -84,3 +84,8 @@ const styles = StyleSheet.create({
   meta: { flexDirection: 'row', gap: spacing.lg, marginTop: spacing.xs },
   metaItem: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },
 });
+
+/** Prep + cook, so recipes with no cooking (drinks, salads) don't show "0 min". */
+function totalMinutes(recipe: RecipeSummary): number {
+  return (recipe.prepTimeMinutes ?? 0) + recipe.cookTimeMinutes;
+}
