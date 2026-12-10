@@ -24,7 +24,7 @@ export function FavouritesScreen({ navigation }: FavouritesScreenProps) {
           message="Tap the heart on any recipe to save it here."
           action={{
             label: 'Browse recipes',
-            onPress: () => navigation.navigate('HomeTab', { screen: 'Home' }),
+            onPress: () => navigation.navigate('HomeTab', { screen: 'Home', pop: true }),
           }}
         />
       </View>
