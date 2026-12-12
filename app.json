@@ -25,6 +25,12 @@
     "plugins": [
       "expo-secure-store",
       "expo-image"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4e18083d-2f8e-4009-83eb-bf44236141de"
+      }
+    },
+    "owner": "osalhk"
   }
 }
