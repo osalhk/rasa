@@ -113,14 +113,9 @@ The app uses **Redux Toolkit**, with **RTK Query for the recipe data** and **`cr
 
 ## Key decisions
 
-> ✏️ **Rewrite this section in your own words before submitting.** The assignment marks your explanation, not the code's.
-
-1. **RTK Query for recipes, thunks for auth.** See "State management choice" above.
-2. **Feature-based folders.** Each feature (`auth`, `recipes`, `favourites`, `settings`) owns its slice, API code, components, screens and tests, so everything about a feature is in one folder. Only code shared by several features goes in `components/`, `theme/` or `services/`.
-3. **Favourites store a snapshot, not just an id.** Each favourite keeps the card fields (name, image, cuisine, rating…). The Favourites tab therefore renders straight away after a restart without any network request. Details still loads the full recipe by id.
-4. **Tokens in expo-secure-store.** It is backed by the iOS Keychain and the Android Keystore, so it meets the "no AsyncStorage or MMKV for tokens" rule while still working in Expo Go. Both the access and refresh tokens are kept there, and logout deletes them.
-5. **Typed navigation with Details in two stacks.** Details is registered in both the Home stack and the Favourites stack, so the back button returns to the tab you came from. Both stacks declare `Details: { recipeId: number }`, so only the id is ever passed.
-6. **Simulated registration.** DummyJSON's `/users/add` returns the new user but does not save it, so a new account cannot log in. After registering, the app returns to Login and explains this, instead of pretending the account works.
+1. **Expo and DummyJSON.** I used Expo instead of the React Native CLI because my laptop has no Android SDK, and Expo Go let me run the app straight on my phone. For the data I used DummyJSON recipes instead of TheMealDB, because my twist is infinite scroll and TheMealDB has no paging. DummyJSON supports `limit` and `skip`, so every page is a real request, and it is also the API I use for login.
+2. **RTK Query for recipes, thunks for login.** RTK Query gives me loading, error, caching and refetching from one endpoint, so I don't have to write that code by hand. Its `infiniteQuery` also handles the next page and `hasNextPage` for the infinite scroll. Login is different: it also has to save the tokens securely and restore the session when the app opens, so I used a thunk for it.
+3. **Feature-based folders.** Each feature (`auth`, `recipes`, `favourites`, `settings`) has its own folder with its screens, slice, API code and tests. This makes things easy to find: everything about favourites, for example, is in one place. Only code that several features use goes in `components/`, `theme/` or `services/`.
 
 ## Testing
 
