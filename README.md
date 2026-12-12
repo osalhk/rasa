@@ -26,7 +26,7 @@ Rasa lets you sign in, browse recipes in an endlessly scrolling list, open a rec
 Requirements: Node 20 or newer, and the **Expo Go** app on an Android or iOS phone (or an emulator).
 
 ```bash
-git clone <this repo>
+git clone https://github.com/osalhk/rasa.git
 cd rasa
 npm install
 npx expo start
