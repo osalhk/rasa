@@ -23,6 +23,10 @@ Rasa lets you sign in, browse recipes in an endlessly scrolling list, open a rec
 
 ## Setup
 
+**Android APK:** a release build is attached to the [v1.0.0 release](https://github.com/osalhk/rasa/releases/tag/v1.0.0). Download `Rasa.apk` on an Android phone and install it (allow "Install unknown apps" when asked). Log in with `emilys` / `emilyspass`.
+
+To run from source instead:
+
 Requirements: Node 20 or newer, and the **Expo Go** app on an Android or iOS phone (or an emulator).
 
 ```bash
